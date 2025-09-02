@@ -1,0 +1,2 @@
+google.com, pub-1999425433770493, DIRECT, f08c47fec0942fa0
+tappx.com, f2ff3a175, DIRECT, 9f375a07da0318ec
